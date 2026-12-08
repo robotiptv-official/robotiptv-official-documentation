@@ -4,6 +4,10 @@
 * [Start Here: Official Domain and Support Routes](start-here-official-domain-and-support-routes.md)
 * [Pull Request Template](pull-request-template.md)
 
+## Best IPTV
+
+* [7 IPTV Subscription Services Compared for 2027: Prices, Screens and Trials](best-iptv/iptv-subscription.md)
+
 ## Guides
 
 * [RobotIPTV Official Documentation Hub: Setup, Pricing & Support](guides/robotiptv-official-documentation-hub-setup-pricing-and-support.md)
