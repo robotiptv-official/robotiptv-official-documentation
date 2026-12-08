@@ -32,6 +32,7 @@
 * [Xtream Codes Login Explained: Setup on TiviMate, Smarters and IBO Player](guides/xtream-codes.md)
 * [IPTV Not Working Today? 12 Fixes for Firestick, Smart TV and Android](guides/iptv-not-working.md)
 * [IPTV Buffering and Freezing: 6 Causes and the Fix for Each One](guides/iptv-buffering.md)
+* [IPTV vs Cable: Cost, Channels, Quality and Which One Fits Your Home](guides/iptv-vs-cable.md)
 
 ## Help
 
