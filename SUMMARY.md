@@ -29,6 +29,7 @@
 * [RobotIPTV Players: TiviMate, IPTV Smarters, M3U and Xtream Codes](guides/robotiptv-players-tivimate-iptv-smarters-m3u-and-xtream-codes.md)
 * [Account Safety](guides/account-safety.md)
 * [README](guides/readme.md)
+* [Xtream Codes Login Explained: Setup on TiviMate, Smarters and IBO Player](guides/xtream-codes.md)
 
 ## Help
 
