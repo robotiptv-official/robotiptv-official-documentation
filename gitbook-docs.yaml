@@ -15,7 +15,7 @@ site:
           path: home
           default: true
           content:
-            directory: ./home
+            directory: /
     - type: section
       key: section-2
       title: Documentation
