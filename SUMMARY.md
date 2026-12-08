@@ -9,6 +9,7 @@
 * [7 IPTV Subscription Services Compared for 2027: Prices, Screens and Trials](best-iptv/iptv-subscription.md)
 * [7 IPTV Free Trial Offers for 2027 and a Plan to Test Each One Properly](best-iptv/iptv-free-trial.md)
 * [7 Best IPTV USA Services Compared for 2027: US Channels, Sports and Real Prices](best-iptv/best-iptv-usa.md)
+* [7 Best IPTV for Firestick Picks for 2027: Services, Apps and a 10-Minute Setup](best-iptv/best-iptv-for-firestick.md)
 
 ## Guides
 
