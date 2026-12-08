@@ -17,3 +17,4 @@ Live product information is on [robotiptv.com](https://robotiptv.com/).
 
 * Added 6 Best IPTV guides (subscription, free trial, USA, Firestick, sports, NBA).
 * Added 4 help guides: Xtream Codes, IPTV not working, IPTV buffering, IPTV vs cable.
+* Fixed the page settings of the IPTV vs cable guide.
