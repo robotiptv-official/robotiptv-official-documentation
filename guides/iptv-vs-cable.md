@@ -2,7 +2,7 @@
 description: >-
   IPTV vs cable in 2026: cost per year, channels, picture quality, contracts,
   sports and reliability compared side by side, plus who should switch.
-tagTitle: IPTV vs Cable TV in 2026: How to Choose and Save Money
+tagTitle: "IPTV vs Cable TV in 2026: How to Choose and Save Money"
 cover: ../.gitbook/assets/iptv-vs-cable-cover.png
 coverY: 0
 ---
