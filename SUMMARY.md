@@ -11,6 +11,7 @@
 * [7 Best IPTV USA Services Compared for 2027: US Channels, Sports and Real Prices](best-iptv/best-iptv-usa.md)
 * [7 Best IPTV for Firestick Picks for 2027: Services, Apps and a 10-Minute Setup](best-iptv/best-iptv-for-firestick.md)
 * [7 Best IPTV for Sports Options in 2027: Live Games, 4K and a Match-Day Checklist](best-iptv/iptv-for-sports.md)
+* [7 Best IPTV for NBA Picks for 2026-27: Live Games, Blackouts and Price](best-iptv/best-iptv-for-nba.md)
 
 ## Guides
 
