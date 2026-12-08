@@ -6,7 +6,7 @@
 
 ## Best IPTV
 
-* [7 IPTV Subscription Services Compared for 2027: Prices, Screens and Trials](best-iptv/iptv-subscription.md)
+* [7 IPTV Free Trial Offers for 2027 and a Plan to Test Each One Properly](best-iptv/iptv-free-trial.md)
 
 ## Guides
 
