@@ -30,6 +30,7 @@
 * [Account Safety](guides/account-safety.md)
 * [README](guides/readme.md)
 * [Xtream Codes Login Explained: Setup on TiviMate, Smarters and IBO Player](guides/xtream-codes.md)
+* [IPTV Not Working Today? 12 Fixes for Firestick, Smart TV and Android](guides/iptv-not-working.md)
 
 ## Help
 
