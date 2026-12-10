@@ -27,6 +27,7 @@ site:
           title: Documentation
           path: documentation
           default: true
+          draft: true
           content:
             directory: null
     - type: section
