@@ -2,7 +2,7 @@
 description: >-
   IPTV buffering or freezing? Learn the 6 real causes and how to fix each one:
   speed, Wi-Fi, app buffer size, ISP throttling, device and server load.
-tagTitle: How to Stop IPTV Buffering and Freezing (2026 Fix Guide)
+tagTitle: How to Stop IPTV Buffering and Freezing (2027 Fix Guide)
 cover: ../.gitbook/assets/iptv-buffering-cover.png
 coverY: 0
 ---

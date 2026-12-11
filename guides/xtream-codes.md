@@ -2,7 +2,7 @@
 description: >-
   Xtream Codes explained: what the server URL, username and password do, how
   to enter them in TiviMate, IPTV Smarters and IBO Player, and how to fix login errors.
-tagTitle: How to Use Xtream Codes Login on IPTV Apps (2026 Guide)
+tagTitle: How to Use Xtream Codes Login on IPTV Apps (2027 Guide)
 cover: ../.gitbook/assets/xtream-codes-cover.png
 coverY: 0
 ---

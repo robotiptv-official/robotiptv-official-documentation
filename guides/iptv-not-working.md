@@ -2,7 +2,7 @@
 description: >-
   IPTV not working? Find the cause in 2 minutes: login, expired line, app,
   internet or device. Step-by-step fixes for Firestick, Smart TV and Android.
-tagTitle: How to Fix IPTV Not Working on Any Device (2026 Guide)
+tagTitle: How to Fix IPTV Not Working on Any Device (2027 Guide)
 cover: ../.gitbook/assets/iptv-not-working-cover.png
 coverY: 0
 ---
